@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<!-- saved from url=(0053)https://portal.pdvportal.com/affiliates/documents/api -->
+<html lang="en-US" class=" js flexbox canvas canvastext webgl no-touch geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-param" content="_csrf">
+<meta name="csrf-token" content="xPZ55n8MT3Jwj_5P_qeD7MewacsJ5uPtTZTlB1Z6RuSowT--EWN4K125zzqSyq6nv8E8_jifzrIg8oRhOQoo1A==">
+    <title>API Integration Guide</title>
+    <link href="./API Integration Guide_files/jquery-ui.theme.css" rel="stylesheet">
+<link href="./API Integration Guide_files/bootstrap.css" rel="stylesheet">
+<link href="./API Integration Guide_files/animate.css" rel="stylesheet">
+<link href="./API Integration Guide_files/font-awesome.min.css" rel="stylesheet">
+<link href="./API Integration Guide_files/animsition.min.css" rel="stylesheet">
+<link href="./API Integration Guide_files/daterangepicker-bs3.css" rel="stylesheet">
+<link href="./API Integration Guide_files/morris.css" rel="stylesheet">
+<link href="./API Integration Guide_files/owl.carousel.css" rel="stylesheet">
+<link href="./API Integration Guide_files/owl.theme.css" rel="stylesheet">
+<link href="./API Integration Guide_files/rickshaw.min.css" rel="stylesheet">
+<link href="./API Integration Guide_files/bootstrap-datetimepicker.min.css" rel="stylesheet">
+<link href="./API Integration Guide_files/jquery.dataTables.min.css" rel="stylesheet">
+<link href="./API Integration Guide_files/datatables.bootstrap.min.css" rel="stylesheet">
+<link href="./API Integration Guide_files/chosen.css" rel="stylesheet">
+<link href="./API Integration Guide_files/summernote.css" rel="stylesheet">
+<link href="./API Integration Guide_files/main.css" rel="stylesheet">
+<link href="./API Integration Guide_files/colors.css" rel="stylesheet"><style type="text/css">.jqstooltip { position: absolute;left: 0px;top: 0px;visibility: hidden;background: rgb(0, 0, 0) transparent;background-color: rgba(0,0,0,0.6);filter:progid:DXImageTransform.Microsoft.gradient(startColorstr=#99000000, endColorstr=#99000000);-ms-filter: "progid:DXImageTransform.Microsoft.gradient(startColorstr=#99000000, endColorstr=#99000000)";color: white;font: 10px arial, san serif;text-align: left;white-space: nowrap;padding: 5px;border: 1px solid white;z-index: 10000;}.jqsfield { color: white;font: 10px arial, san serif;text-align: left;}</style></head>
+<body id="minovate" class="appWrapper device-lg scheme-default default-scheme-color header-fixed aside-fixed rightbar-hidden">
+
+
+
+<div id="wrap" class="animsition" style="animation-duration: 1.5s; opacity: 1;">
+    <!-- ===============================================
+    ================= HEADER Content ===================
+    ================================================ -->
+
+    <!-- Branding -->
+
+    <!-- Branding end -->
+
+
+    <!-- Left-side navigation -->
+    <!--            <ul class="nav-left pull-left list-unstyled list-inline">-->
+    <!--                <li class="sidebar-collapse divided-right">-->
+    <!--                    <a role="button" tabindex="0" class="collapse-sidebar">-->
+    <!--                        <i class="fa fa-outdent"></i>-->
+    <!--                    </a>-->
+    <!--                </li>-->
+    <!--            </ul>-->
+    <!-- Left-side navigation end -->
+
+
+    <!-- Right-side navigation -->
+
+    <!-- Right-side navigation end -->
+
+
+
+    <!--/ HEADER Content  -->
+
+
+    <!-- =================================================
+    ================= CONTROLS Content ===================
+    ================================================== -->
+    <div id="controls">
+
+
+        <!-- ================================================
+        ================= SIDEBAR Content ===================
+        ================================================= -->
+        <aside id="sidebar" class="scheme-default aside-fixed">
+
+
+            <div id="sidebar-wrap">
+
+                <div class="slimScrollDiv" style="position: relative; overflow: hidden; width: auto; height: 100%;"><div class="panel-group slim-scroll" role="tablist" style="overflow: hidden; width: auto; height: 100%;">
+                    <div class="panel panel-default">
+
+                        <div id="sidebarNav" class="panel-collapse collapse in" role="tabpanel">
+                            <div class="panel-body">
+                                <!-- ===================================================
+                                ================= NAVIGATION Content ===================
+                                ==================================================== -->
+
+                                <div class="branding" style="padding-top: 10px; padding-bottom:10px;">
+                                    <img class="main_logo_img" src="./API Integration Guide_files/LEADSTACK.png">
+                                </div>
+                                <ul id="navigation"><li class="dropdown"><a href="https://portal.pdvportal.com/affiliates/documents/api#"><i class="fa fa-line-chart" aria-hidden="true"></i><span>Report</span><i class="fa fa-plus"></i></a>
+<ul>
+<li><a href="https://portal.pdvportal.com/affiliates/report/index"><span>Dashboard</span></a></li>
+<li><a href="https://portal.pdvportal.com/affiliates/timing-insights/daily"><span>Daily Report</span></a></li>
+<li><a href="https://portal.pdvportal.com/affiliates/timing-insights/weekly"><span>Weekly Report</span></a></li>
+<li><a href="https://portal.pdvportal.com/affiliates/timing-insights/monthly"><span>Monthly Report</span></a></li>
+<li><a href="https://portal.pdvportal.com/affiliates/report/by-sub-id"><span>API Sub ID Report</span></a></li>
+<li><a href="https://portal.pdvportal.com/affiliates/lead/index"><span>API Leads Report</span></a></li>
+</ul>
+</li>
+<li class=""><a href="https://portal.pdvportal.com/affiliates/marketplaces/index"><i class="fa fa-asterisk" aria-hidden="true"></i><span>Offer Marketplace</span></a></li>
+<li class="open active dropdown"><a href="https://portal.pdvportal.com/affiliates/documents/api#"><i class="fa fa-link" aria-hidden="true"></i><span>Integrations</span><i class="fa fa-plus"></i></a>
+<ul style="display: block;">
+<li class="active"><a href="https://portal.pdvportal.com/affiliates/documents/api"><span>API Integration Guide</span></a></li>
+<li><a href="https://portal.pdvportal.com/affiliates/documents/iframe"><span>iFrame Integration Guide</span></a></li>
+<li><a href="https://portal.pdvportal.com/affiliates/postback-manager/index"><span>Postback Manager</span></a></li>
+</ul>
+</li>
+<li class="dropdown"><a href="https://portal.pdvportal.com/affiliates/documents/api#"><i class="fa fa-photo" aria-hidden="true"></i><span>Creatives</span><i class="fa fa-plus"></i></a>
+<ul>
+<li><a href="https://portal.pdvportal.com/affiliates/email-templates"><span>Email Templates</span></a></li>
+<li><a href="https://portal.pdvportal.com/affiliates/banners"><span>Display Ads</span></a></li>
+</ul>
+</li>
+<li class=""><a href="https://portal.pdvportal.com/affiliates/payments/index"><i class="fa fa-history" aria-hidden="true"></i><span>Payment History</span></a></li>
+<li class="dropdown"><a href="https://portal.pdvportal.com/affiliates/documents/api#"><i class="fa fa-users" aria-hidden="true"></i><span>Compliance</span><i class="fa fa-plus"></i></a>
+<ul>
+<li><a href="https://portal.pdvportal.com/affiliates/user/questionnaire"><span>Compliance Questionnaire</span></a></li>
+</ul>
+</li>
+<li class="dropdown"><a href="https://portal.pdvportal.com/affiliates/documents/api#"><i class="fa fa-cogs" aria-hidden="true"></i><span>Settings</span><i class="fa fa-plus"></i></a>
+<ul>
+<li><a href="https://portal.pdvportal.com/affiliates/profile/update"><span>Update Profile</span></a></li>
+</ul>
+</li>
+<li class=""><a href="https://portal.pdvportal.com/site/logout"><i class="fa fa-sign-out" aria-hidden="true"></i><span>Logout</span></a></li></ul>                                <!--/ NAVIGATION Content -->
+
+
+                            </div>
+                                                            <hr style="border: 0.5px solid #0064ff; padding: 0; margin: 10px 0px;">
+                                <div class="swap-account-manager" style="color: black; padding: 0px 0px 0px 18px;">
+                                    <h4 style="font-size: 13px; font-weight:bold;">Account Manager:</h4>
+                                    <p style="font-size:12px; font-weight:bold; color: grey;">Paulo Villa</p>
+                                    <p style="font-size:12px; font-weight:bold; color: grey;">paulo@leadstackmedia.com</p>
+                                </div>
+                                <hr style="border: 0.5px solid #0064ff; padding: 0; margin: 10px 0px;">
+                                <div class="swap-account-manager" style="color: black; padding: 0px 0px 0px 18px;">
+                                    <h4 style="font-size: 13px; font-weight:bold;">Balance:</h4>
+                                    <p style="font-size:12px; font-weight:bold; color: grey;">$54.70</p>
+                                </div>
+                                <hr style="border: 0.5px solid #0064ff; padding: 0; margin: 10px 0px;">
+
+                                
+                        </div>
+                    </div>
+
+
+                </div><div class="slimScrollBar" style="background: rgb(0, 0, 0); width: 7px; position: absolute; top: 0px; opacity: 0.4; display: none; border-radius: 7px; z-index: 99; right: 1px; height: 835px;"></div><div class="slimScrollRail" style="width: 7px; height: 100%; position: absolute; top: 0px; display: none; border-radius: 7px; background: rgb(51, 51, 51); opacity: 0.2; z-index: 90; right: 1px;"></div></div>
+
+            </div>
+
+
+        </aside>
+        <!--/ SIDEBAR Content -->
+
+
+        <!-- =================================================
+        ================= RIGHTBAR Content ===================
+        ================================================== -->
+
+
+    </div>
+    <!--/ CONTROLS Content -->
+
+
+    <!-- ====================================================
+    ================= CONTENT ===============================
+    ===================================================== -->
+    <section id="content">
+
+                <div class="page page-forms-common">
+
+            <div class="pageheader">
+
+                <h2>API Integration Guide</h2>
+
+                <!--    <div class="page-bar">
+                    <ul class="page-breadcrumb"><li><a href="/"><i class="fa fa-home"></i> Home</a></li><li><span class="active">API Integration Guide</span></li></ul>                </div>-->
+            </div>
+                        
+
+<p style="margin:10px 0;">Generate leads from your own form and post into our panel of 100+ lenders and alternative lending solutions.</p>
+
+<section class="tile" style="margin-top:10px;">
+    <p> To send a customer you can call a http POST request with the required parameters described below.</p>
+
+    <p>
+        <b>URL:</b> <a href="https://usa-ping.leadstackmedia.com/api/lead">https://usa-ping.leadstackmedia.com/api/lead</a>
+    </p>
+
+    <p style="font-size: 16px"><b>This endpoint is async-only.</b> Every request must include <code>async=1</code>. The response to this POST only confirms the lead was received for processing (see "Success Response" below) - it never contains the final accept/decline result. Poll the Check Lead Status endpoint with the returned <code>code</code> to get the outcome.</p>
+
+<h3>
+Fields
+</h3>
+
+<div class="tile-body">
+            <section class="tile"><div class="tile-body"><div id="w0" class="dataTables_wrapper  dt-bootstrap no-footer-view"><table class="table table-custom dataTable no-footer table table-custom dataTable no-footer"><thead>
+<tr><th class="sorting">Parameter</th><th class="sorting">Required</th><th class="sorting">Data Type</th><th class="sorting">Description</th></tr>
+</thead>
+<tbody>
+<tr data-key="0"><td><b>async</b></td><td>Yes</td><td>integer</td><td>Required. Must be set to 1 - the API only supports async responses. Poll the status endpoint below with the returned <code>code</code> for the final result.</td></tr>
+<tr data-key="1"><td><b>aff_id</b></td><td>Yes</td><td>string</td><td>Aff id will be provided</td></tr>
+<tr data-key="2"><td><b>ckm_key</b></td><td>Yes</td><td>string</td><td>CKM key will be provided</td></tr>
+<tr data-key="3"><td>sub_aff</td><td>No</td><td>string</td><td>Sub ID to separate campaigns</td></tr>
+<tr data-key="4"><td><b>loan_amount</b></td><td>Yes</td><td>integer</td><td>100 -&gt;50000</td></tr>
+<tr data-key="5"><td>title</td><td>No</td><td>string</td><td>Valid values: 'Mr.','Ms.','Mrs.','Miss.'</td></tr>
+<tr data-key="6"><td><b>first_name</b></td><td>Yes</td><td>string</td><td>3 -&gt; 35 characters</td></tr>
+<tr data-key="7"><td><b>last_name</b></td><td>Yes</td><td>string</td><td>3 -&gt; 35 characters</td></tr>
+<tr data-key="8"><td><b>date_birth</b></td><td>Yes</td><td>date</td><td>Y-m-d</td></tr>
+<tr data-key="9"><td><b>email</b></td><td>Yes</td><td>string</td><td>Customer email</td></tr>
+<tr data-key="10"><td><b>post_code</b></td><td>Yes</td><td>string</td><td>Customer zip code</td></tr>
+<tr data-key="11"><td>house_number</td><td>No</td><td>string</td><td>House number or name, max 35</td></tr>
+<tr data-key="12"><td><b>street</b></td><td>Yes</td><td>string</td><td>3 -&gt; 35 characters</td></tr>
+<tr data-key="13"><td><b>city</b></td><td>Yes</td><td>string</td><td>3 -&gt; 35 characters</td></tr>
+<tr data-key="14"><td><b>state</b></td><td>Yes</td><td>string</td><td>USA state name</td></tr>
+<tr data-key="15"><td><b>mobile_phone</b></td><td>Yes</td><td>string</td><td>Min:10, max: 10. <br>Valid USA mobile phone number</td></tr>
+<tr data-key="16"><td><b>home_phone</b></td><td>Yes</td><td>string</td><td>Min:10, max: 11. <br>Valid USA home phone number</td></tr>
+<tr data-key="17"><td><b>residence_type</b></td><td>Yes</td><td>string</td><td>Valid values: <br>‘Home Owner’', ‘Renting’</td></tr>
+<tr data-key="18"><td>move_here_date</td><td>No</td><td>date</td><td>Y-m-d</td></tr>
+<tr data-key="19"><td><b>income_source</b></td><td>Yes</td><td>string</td><td>Valid values: <br>'Full Time Employed, Part Time Employed, Self Employed, Temporary Employed', 'Retired', 'Disability Benefits', 'Benefits'</td></tr>
+<tr data-key="20"><td>employment_started</td><td>No</td><td>date</td><td>Y-m-d</td></tr>
+<tr data-key="21"><td><b>company_name</b></td><td>Yes</td><td>date</td><td>Company name, max: 1-&gt; 128 characters</td></tr>
+<tr data-key="22"><td><b>job_title</b></td><td>Yes</td><td>string</td><td>Job title, max: 1-&gt; 128 characters</td></tr>
+<tr data-key="23"><td><b>work_phone</b></td><td>Yes</td><td>string</td><td>Min:10, max: 11. <br>Valid USA work phone number</td></tr>
+<tr data-key="24"><td><b>monthly_income</b></td><td>Yes</td><td>number</td><td>Applicants total monthly income</td></tr>
+<tr data-key="25"><td><b>income_payment_type</b></td><td>Yes</td><td>string</td><td>Valid values: 'Direct Deposit', 'Check'</td></tr>
+<tr data-key="26"><td><b>next_pay_date</b></td><td>Yes</td><td>date</td><td>Y-m-d Future date</td></tr>
+<tr data-key="27"><td><b>second_pay_date</b></td><td>Yes</td><td>date</td><td>Y-m-d Future date</td></tr>
+<tr data-key="28"><td><b>pay_frequency</b></td><td>Yes</td><td>date</td><td>Valid values: <br>'Last Monday of month', 'Last Tuesday of month', <br>'Last Wednesday of month', 'Last Thursday of month', <br>'Last Friday of month', 'Last Working Day of month', <br>'Specific Day of month', 'Weekly', 'Twice Monthly',</td></tr>
+<tr data-key="29"><td><b>social_security_number</b></td><td>Yes</td><td>number</td><td>9 numerics</td></tr>
+<tr data-key="30"><td><b>driver_license_number</b></td><td>Yes</td><td>string</td><td>Min: 4, max: 25 characters</td></tr>
+<tr data-key="31"><td><b>bank_name</b></td><td>Yes</td><td>string</td><td>Bank name</td></tr>
+<tr data-key="32"><td><b>bank_account_number</b></td><td>Yes</td><td>number</td><td>Min: 4 numerics, max: 25 numerics</td></tr>
+<tr data-key="33"><td><b>bank_aba</b></td><td>Yes</td><td>number</td><td>9 numerics</td></tr>
+<tr data-key="34"><td>bank_start</td><td>No</td><td>date</td><td>Y-m-d</td></tr>
+<tr data-key="35"><td><b>bank_type</b></td><td>Yes</td><td>string</td><td>Valid values: ‘Checking’, ‘Savings’</td></tr>
+<tr data-key="36"><td>title_loan</td><td>No</td><td>integer</td><td>Valid values: 0, 1.</td></tr>
+<tr data-key="37"><td><b>military_active</b></td><td>Yes</td><td>number</td><td>Valid values:<br>0,1 <br>1 if active in Military, otherwise leave it 0</td></tr>
+<tr data-key="38"><td><b>term_email</b></td><td>Yes</td><td>number</td><td>Valid values:<br>0,1 <br>1 if marketing consent for Email, otherwise leave it 0</td></tr>
+<tr data-key="39"><td><b>term_sms</b></td><td>Yes</td><td>number</td><td>Valid values:<br>0,1 <br>1 if marketing consent for SMS, otherwise leave it 0</td></tr>
+<tr data-key="40"><td><b>user_agent</b></td><td>Yes</td><td>string</td><td>User agent of customer browser</td></tr>
+<tr data-key="41"><td><b>ip</b></td><td>Yes</td><td>string</td><td>Ip of customer</td></tr>
+<tr data-key="42"><td><b>website</b></td><td>Yes</td><td>string</td><td>Reference site to identify (max 50 characters)</td></tr>
+<tr data-key="43"><td>approximate_credit_score</td><td>No</td><td>string</td><td>Valid values: <br>'Excellent', 'Good', 'Fair', 'Poor'</td></tr>
+<tr data-key="44"><td>min_price</td><td>No</td><td>number</td><td>Minimum acceptable price for the lead.
+                <br>If our accepted price is lower, the lead will be rejected.
+                <br>If rejected, response may include <b>reject_price</b> so you can retry with updated min_price.</td></tr>
+</tbody></table>
+<div class="summary"></div>
+</div></div></section></div>
+
+<h3>Response</h3>
+
+<p style="font-size: 16px">Response in JSON format describe in details below:</p>
+
+<h4> 1. Success Response </h4>
+
+<p>Confirms the lead was received and queued for processing - not the final result. Use <code>code</code> to poll the Check Lead Status endpoint below for the accept/decline outcome.</p>
+
+<pre>    <code>
+    [
+        'success' : true,
+        'message’ : 'Success',
+        'code' : ‘code of the app to check status’,
+    ]
+    </code>
+</pre>
+
+<h4> 2. Validation Error Response </h4>
+
+<pre>    <code>
+    [
+        'success' : false,
+        'message' : 'Fail model load or validate',
+        'errors' : []
+    ]
+
+    </code>
+</pre>
+
+<h4> 3. Error Response </h4>
+
+<pre>    <code>
+    [
+        'success' : false,
+        'message' : 'Internal error',
+        'price' : 0
+    ]
+
+    </code>
+</pre>
+
+<h3>Check Lead Status</h3>
+
+<p>
+    <b>URL:</b> <a href="https://usa-ping.leadstackmedia.com/api/status">https://usa-ping.leadstackmedia.com/api/status</a><br>
+    <b>Method:</b> <span>POST</span> <br>
+</p>
+<h3>
+Fields
+</h3>
+<div class="tile-body">
+            <section class="tile"><div class="tile-body"><div id="w1" class="dataTables_wrapper  dt-bootstrap no-footer-view"><table class="table table-custom dataTable no-footer table table-custom dataTable no-footer"><thead>
+<tr><th class="sorting">Parameter</th><th class="sorting">Required</th><th class="sorting">Data Type</th><th class="sorting">Description</th></tr>
+</thead>
+<tbody>
+<tr data-key="0"><td>aff_id</td><td>Yes</td><td>string</td><td>Aff id will be provided</td></tr>
+<tr data-key="1"><td>ckm_key</td><td>Yes</td><td>string</td><td>CKM key will be provided</td></tr>
+<tr data-key="2"><td>code</td><td>Yes</td><td>string</td><td>Application code which get from first step above</td></tr>
+</tbody></table>
+<div class="summary"></div>
+</div></div></section></div>
+
+<h4> Status can be: </h4>
+
+<ul>
+    <li><b>Accepted</b></li>
+    <li><b>Pending</b></li>
+    <li><b>Declined</b></li>
+    <li><b>Error</b></li>
+</ul>
+
+<h4> Response example </h4>
+
+<pre>    <code>
+    [
+        'success' : true,
+        ‘status’ : ‘Accepted’,
+        'message’ : 'Success',
+        'price' : ‘price of lead’,
+        ‘redirect_url’ : 'redirect link'
+    ]
+    </code>
+</pre>
+
+</section>
+
+<style>
+pre,pre code{
+    white-space:normal;
+}
+</style>        </div>
+
+
+    </section>
+    <!--/ CONTENT -->
+
+
+</div>
+<!-- ===============================================
+============== Page Specific Scripts ===============
+================================================
+
+
+-->
+<!--/ Page Specific Scripts -->
+
+<div id="modal" class="fade modal" role="dialog">
+<div class="modal-dialog ">
+<div class="modal-content">
+<div id="modalHeader" class="modal-header">
+<button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+
+</div>
+<div class="modal-body">
+<div id="modalContent"></div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div id="modalQuestionnaire" class="fade modal" role="dialog">
+<div class="modal-dialog ">
+<div class="modal-content">
+<div class="modal-header">
+<button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+
+</div>
+<div class="modal-body">
+<div id="modalQuestionnaireContent"></div>
+</div>
+
+</div>
+</div>
+</div>
+<script type="text/javascript" async="" src="./API Integration Guide_files/d80fiiqn"></script><script src="./API Integration Guide_files/jquery.js"></script>
+<script src="./API Integration Guide_files/jquery-ui.min.js"></script>
+<script src="./API Integration Guide_files/yii.js"></script>
+<script src="./API Integration Guide_files/yii.gridView.js"></script>
+<script src="./API Integration Guide_files/modernizr-2.8.3-respond-1.4.2.min.js"></script>
+<script src="./API Integration Guide_files/jRespond.min.js"></script>
+<script src="./API Integration Guide_files/d3.min.js"></script>
+<script src="./API Integration Guide_files/d3.layout.min.js"></script>
+<script src="./API Integration Guide_files/rickshaw.min.js"></script>
+<script src="./API Integration Guide_files/jquery.sparkline.min.js"></script>
+<script src="./API Integration Guide_files/jquery.slimscroll.min.js"></script>
+<script src="./API Integration Guide_files/jquery.animsition.min.js"></script>
+<script src="./API Integration Guide_files/moment.min.js"></script>
+<script src="./API Integration Guide_files/daterangepicker.js"></script>
+<script src="./API Integration Guide_files/screenfull.min.js"></script>
+<script src="./API Integration Guide_files/jquery.flot.min.js"></script>
+<script src="./API Integration Guide_files/jquery.flot.tooltip.min.js"></script>
+<script src="./API Integration Guide_files/jquery.flot.spline.min.js"></script>
+<script src="./API Integration Guide_files/jquery.easypiechart.min.js"></script>
+<script src="./API Integration Guide_files/raphael-min.js"></script>
+<script src="./API Integration Guide_files/morris.min.js"></script>
+<script src="./API Integration Guide_files/owl.carousel.min.js"></script>
+<script src="./API Integration Guide_files/bootstrap-datetimepicker.min.js"></script>
+<script src="./API Integration Guide_files/jquery.dataTables.min.js"></script>
+<script src="./API Integration Guide_files/dataTables.bootstrap.js"></script>
+<script src="./API Integration Guide_files/chosen.jquery.min.js"></script>
+<script src="./API Integration Guide_files/summernote.min.js"></script>
+<script src="./API Integration Guide_files/coolclock.js"></script>
+<script src="./API Integration Guide_files/excanvas.js"></script>
+<script src="./API Integration Guide_files/main.js"></script>
+<script src="./API Integration Guide_files/app.js"></script>
+<script src="./API Integration Guide_files/jquery.pjax.js"></script>
+<script src="./API Integration Guide_files/bootstrap.js"></script>
+<script>jQuery(function ($) {
+jQuery('#w0').yiiGridView({"filterUrl":"\/affiliates\/documents\/api","filterSelector":"#w0-filters input, #w0-filters select"});
+jQuery('#w1').yiiGridView({"filterUrl":"\/affiliates\/documents\/api","filterSelector":"#w1-filters input, #w1-filters select"});
+
+ $(window).on('load',function () {
+        // Initialize Statistics chart
+        var data = [{
+            data: [[1, 15], [2, 40], [3, 35], [4, 39], [5, 42], [6, 50], [7, 46], [8, 49], [9, 59], [10, 60], [11, 58], [12, 74]],
+            label: 'Unique Visits',
+            points: {
+                show: true,
+                radius: 4
+            },
+            splines: {
+                show: true,
+                tension: 0.45,
+                lineWidth: 4,
+                fill: 0
+            }
+        }, {
+            data: [[1, 50], [2, 80], [3, 90], [4, 85], [5, 99], [6, 125], [7, 114], [8, 96], [9, 130], [10, 145], [11, 139], [12, 160]],
+            label: 'Page Views',
+            bars: {
+                show: true,
+                barWidth: 0.6,
+                lineWidth: 0,
+                fillColor: {colors: [{opacity: 0.3}, {opacity: 0.8}]}
+            }
+        }];
+
+        var options = {
+            colors: ['#e05d6f', '#61c8b8'],
+            series: {
+                shadowSize: 0
+            },
+            legend: {
+                backgroundOpacity: 0,
+                margin: -7,
+                position: 'ne',
+                noColumns: 2
+            },
+            xaxis: {
+                tickLength: 0,
+                font: {
+                    color: '#fff'
+                },
+                position: 'bottom',
+                ticks: [
+                    [1, 'JAN'], [2, 'FEB'], [3, 'MAR'], [4, 'APR'], [5, 'MAY'], [6, 'JUN'], [7, 'JUL'], [8, 'AUG'], [9, 'SEP'], [10, 'OCT'], [11, 'NOV'], [12, 'DEC']
+                ]
+            },
+            yaxis: {
+                tickLength: 0,
+                font: {
+                    color: '#fff'
+                }
+            },
+            grid: {
+                borderWidth: {
+                    top: 0,
+                    right: 0,
+                    bottom: 1,
+                    left: 1
+                },
+                borderColor: 'rgba(255,255,255,.3)',
+                margin: 0,
+                minBorderMargin: 0,
+                labelMargin: 20,
+                hoverable: true,
+                clickable: true,
+                mouseActiveRadius: 6
+            },
+            tooltip: true,
+            tooltipOpts: {
+                content: '%s: %y',
+                defaultTheme: false,
+                shifts: {
+                    x: 0,
+                    y: 20
+                }
+            }
+        };
+
+        var plot = $.plot($("#statistics-chart"), data, options);
+
+        $(window).resize(function () {
+            // redraw the graph in the correctly sized div
+            plot.resize();
+            plot.setupGrid();
+            plot.draw();
+        });
+        // * Initialize Statistics chart
+
+        //Initialize morris chart
+        Morris.Donut({
+            element: 'browser-usage',
+            data: [
+                {label: 'Chrome', value: 25, color: '#00a3d8'},
+                {label: 'Safari', value: 20, color: '#2fbbe8'},
+                {label: 'Firefox', value: 15, color: '#72cae7'},
+                {label: 'Opera', value: 5, color: '#d9544f'},
+                {label: 'Internet Explorer', value: 10, color: '#ffc100'},
+                {label: 'Other', value: 25, color: '#1693A5'}
+            ],
+            resize: true
+        });
+        //*Initialize morris chart
+
+
+        // Initialize owl carousels
+        $('#todo-carousel, #feed-carousel, #notes-carousel').owlCarousel({
+            autoPlay: 5000,
+            stopOnHover: true,
+            slideSpeed: 300,
+            paginationSpeed: 400,
+            singleItem: true,
+            responsive: true
+        });
+
+        $('#appointments-carousel').owlCarousel({
+            autoPlay: 5000,
+            stopOnHover: true,
+            slideSpeed: 300,
+            paginationSpeed: 400,
+            navigation: true,
+            navigationText: ['<i class=\'fa fa-chevron-left\'></i>', '<i class=\'fa fa-chevron-right\'></i>'],
+            singleItem: true
+        });
+        //* Initialize owl carousels
+
+
+        // Initialize rickshaw chart
+        var graph;
+
+        var seriesData = [[], []];
+        var random = new Rickshaw.Fixtures.RandomData(50);
+
+        for (var i = 0; i < 50; i++) {
+            random.addData(seriesData);
+        }
+
+        graph = new Rickshaw.Graph({
+            element: document.querySelector("#realtime-rickshaw"),
+            renderer: 'area',
+            height: 133,
+            series: [{
+                name: 'Series 1',
+                color: 'steelblue',
+                data: seriesData[0]
+            }, {
+                name: 'Series 2',
+                color: 'lightblue',
+                data: seriesData[1]
+            }]
+        });
+
+        var hoverDetail = new Rickshaw.Graph.HoverDetail({
+            graph: graph,
+        });
+
+        graph.render();
+
+        setInterval(function () {
+            random.removeData(seriesData);
+            random.addData(seriesData);
+            graph.update();
+
+        }, 1000);
+        //* Initialize rickshaw chart
+
+        //Initialize mini calendar datepicker
+        $('#mini-calendar').datetimepicker({
+            inline: true
+        });
+        //*Initialize mini calendar datepicker
+
+
+        //todo's
+        $('.widget-todo .todo-list li .checkbox').on('change', function () {
+            var todo = $(this).parents('li');
+
+            if (todo.hasClass('completed')) {
+                todo.removeClass('completed');
+            } else {
+                todo.addClass('completed');
+            }
+        });
+        //* todo's
+
+
+        //initialize datatable
+        $('#project-progress').DataTable({
+            "aoColumnDefs": [
+                {'bSortable': false, 'aTargets': ["no-sort"]}
+            ],
+        });
+        //*initialize datatable
+
+        //load wysiwyg editor
+        $('#summernote').summernote({
+            toolbar: [
+                //['style', ['style']], // no style button
+                ['style', ['bold', 'italic', 'underline', 'clear']],
+                ['fontsize', ['fontsize']],
+                ['color', ['color']],
+                ['para', ['ul', 'ol', 'paragraph']],
+                ['height', ['height']],
+                //['insert', ['picture', 'link']], // no insert buttons
+                //['table', ['table']], // no table button
+                //['help', ['help']] //no help button
+            ],
+            height: 143   //set editable area's height
+        });
+        //*load wysiwyg editor
+    });
+jQuery('#modal').modal({"show":false});
+jQuery('#modalQuestionnaire').modal({"show":false});
+});</script>
+
+<script>
+  window.intercomSettings = {
+    api_base: "https://api-iam.intercom.io",
+    app_id: "d80fiiqn",
+    user_id: '3133',
+    name: 'Ankit Tiwari',
+    email: 'ankitpandit7505029204@gmail.com',
+    created_at: '2024-12-02 18:08:06',
+    user_hash: '5e4a6d8a94aad80d127cc5164f6e1e7eb8648e507b8bf036d67ca400e1dedfe4'
+  };
+</script>
+
+<script>
+  (function(){var w=window;var ic=w.Intercom;if(typeof ic==="function"){ic('reattach_activator');ic('update',w.intercomSettings);}else{var d=document;var i=function(){i.c(arguments);};i.q=[];i.c=function(args){i.q.push(args);};w.Intercom=i;var l=function(){var s=d.createElement('script');s.type='text/javascript';s.async=true;s.src='https://widget.intercom.io/widget/d80fiiqn';var x=d.getElementsByTagName('script')[0];x.parentNode.insertBefore(s,x);};if(document.readyState==='complete'){l();}else if(w.attachEvent){w.attachEvent('onload',l);}else{w.addEventListener('load',l,false);}}})();
+</script>
+
+
+<script type="module" src="./API Integration Guide_files/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;6c0a089bc4eb40079929b5cad1f0d30c&quot;,&quot;r&quot;:1,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<iframe id="intercom-frame" style="position: absolute !important; opacity: 0 !important; width: 1px !important; height: 1px !important; top: 0 !important; left: 0 !important; border: none !important; display: block !important; z-index: -1 !important; pointer-events: none;" aria-hidden="true" tabindex="-1" title="Intercom" src="./API Integration Guide_files/saved_resource.html"></iframe><div class="intercom-lightweight-app"><style id="intercom-lightweight-app-style" type="text/css">
+  @keyframes intercom-lightweight-app-launcher {
+    from {
+      opacity: 0;
+      transform: scale(0.5);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  @keyframes intercom-lightweight-app-gradient {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes intercom-lightweight-app-messenger {
+    0% {
+      opacity: 0;
+      transform: scale(0);
+    }
+    40% {
+      opacity: 1;
+    }
+    100% {
+      transform: scale(1);
+    }
+  }
+
+  .intercom-lightweight-app {
+    position: fixed;
+    z-index: 2147483001;
+    width: 0;
+    height: 0;
+    font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  }
+
+  .intercom-lightweight-app-gradient {
+    position: fixed;
+    z-index: 2147483002;
+    width: 500px;
+    height: 500px;
+    bottom: 0;
+    right: 0;
+    pointer-events: none;
+    background: radial-gradient(
+      ellipse at bottom right,
+      rgba(29, 39, 54, 0.16) 0%,
+      rgba(29, 39, 54, 0) 72%);
+    animation: intercom-lightweight-app-gradient 200ms ease-out;
+  }
+
+  .intercom-lightweight-app-launcher {
+    position: fixed;
+    z-index: 2147483003;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none;
+    bottom: 20px;
+    right: 20px;
+    max-width: 48px;
+    width: 48px;
+    max-height: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: undefined;
+    cursor: pointer;
+    box-shadow: 0 1px 6px 0 rgba(0, 0, 0, 0.06), 0 2px 32px 0 rgba(0, 0, 0, 0.16);
+    transition: transform 167ms cubic-bezier(0.33, 0.00, 0.00, 1.00);
+    box-sizing: content-box;
+  }
+
+
+  .intercom-lightweight-app-launcher:hover {
+    transition: transform 250ms cubic-bezier(0.33, 0.00, 0.00, 1.00);
+    transform: scale(1.1)
+  }
+
+  .intercom-lightweight-app-launcher:active {
+    transform: scale(0.85);
+    transition: transform 134ms cubic-bezier(0.45, 0, 0.2, 1);
+  }
+
+
+  .intercom-lightweight-app-launcher:focus {
+    outline: none;
+
+    
+  }
+
+  .intercom-lightweight-app-launcher-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 48px;
+    height: 48px;
+    transition: transform 100ms linear, opacity 80ms linear;
+  }
+
+  .intercom-lightweight-app-launcher-icon-open {
+    
+        opacity: 1;
+        transform: rotate(0deg) scale(1);
+      
+  }
+
+  .intercom-lightweight-app-launcher-icon-open svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .intercom-lightweight-app-launcher-icon-open svg path {
+    fill: undefined;
+  }
+
+  .intercom-lightweight-app-launcher-icon-self-serve {
+    
+        opacity: 1;
+        transform: rotate(0deg) scale(1);
+      
+  }
+
+  .intercom-lightweight-app-launcher-icon-self-serve svg {
+    height: 44px;
+  }
+
+  .intercom-lightweight-app-launcher-icon-self-serve svg path {
+    fill: undefined;
+  }
+
+  .intercom-lightweight-app-launcher-custom-icon-open {
+    max-height: 24px;
+    max-width: 24px;
+
+    
+        opacity: 1;
+        transform: rotate(0deg) scale(1);
+      
+  }
+
+  .intercom-lightweight-app-launcher-icon-minimize {
+    
+        opacity: 0;
+        transform: rotate(-60deg) scale(0);
+      
+  }
+
+  .intercom-lightweight-app-launcher-icon-minimize svg path {
+    fill: undefined;
+  }
+
+  /* Extended launcher styles */
+  .intercom-lightweight-app-launcher.intercom-launcher-extended {
+    width: calc(180px - 30px);
+    max-width: calc(180px - 30px);
+    height: calc(45px - 26px);
+    max-height: calc(45px - 26px);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 12px 16px 12px 12px !important;
+    gap: 6px;
+    /* Use theme background instead of hardcoded gradient */
+    background: undefined;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0px -2px 50px rgba(0, 0, 0, 0.1);
+    
+  }
+
+  .intercom-lightweight-app-launcher.intercom-launcher-extended .intercom-lightweight-app-launcher-icon {
+    position: relative;
+    width: 24px;
+    height: 24px;
+  }
+
+  .intercom-lightweight-app-launcher-text {
+    /* Match text color with launcher icon */
+    color: undefined;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 140px;
+    opacity: 1;
+    transition: opacity 80ms linear;
+  }
+
+  .intercom-lightweight-app-messenger {
+    position: fixed;
+    z-index: 2147483003;
+    overflow: hidden;
+    background-color: #ffffff;
+    animation: intercom-lightweight-app-messenger 250ms cubic-bezier(0, 1, 1, 1);
+    transform-origin: bottom right;
+
+    
+        width: 400px;
+        height: calc(100% - 40px);
+        max-height: 704px;
+        min-height: 250px;
+        right: 20px;
+        bottom: 20px;
+        box-shadow: 0 5px 40px rgba(0,0,0,0.16);
+      
+
+    border-radius: 24px;
+  }
+
+  .intercom-lightweight-app-messenger-header {
+    height: 64px;
+    border-bottom: none;
+    background: #ffffff;
+  }
+
+  .intercom-lightweight-app-messenger-footer{
+    position:absolute;
+    bottom:0;
+    width: 100%;
+    height: 80px;
+    background: #ffffff;
+    font-size: 14px;
+    line-height: 21px;
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+    box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.05);
+  }
+
+  @media print {
+    .intercom-lightweight-app {
+      display: none;
+    }
+  }
+</style></div></body></html>
