@@ -1,0 +1,52 @@
+{
+  "info": {
+    "_postman_id": "1bf28cb2-6946-4766-b89b-93ef3a88c5f2",
+    "name": "Lead_Stack_Media_clouflare_api",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "31937639"
+  },
+  "item": [
+    {
+      "name": "status_api",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "lead",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"sub_aff\": \"test\",\n    \"loan_amount\": 700,\n\n    \"title\": \"Ms.\",\n    \"first_name\": \"lisa\",\n    \"last_name\": \"cluff\",\n    \"date_birth\": \"1970-03-10\",\n\n    \"email\": \"leeleec714@hotmail.com\",\n    \"post_code\": \"19711\",\n\n    \"house_number\": \"320\",\n    \"street\": \"SECOND ST\",\n    \"city\": \"Newark\",\n    \"state\": \"Delaware\",\n\n    \"mobile_phone\": \"3027330678\",\n    \"home_phone\": \"3027330678\",\n\n    \"residence_type\": \"Renting\",\n    \"move_here_date\": \"2020-07-08\",\n\n    \"income_source\": \"Full Time Employed\",\n    \"employment_started\": \"2019-07-08\",\n\n    \"company_name\": \"delaware park casino\",\n    \"job_title\": \"delaware park casino\",\n    \"work_phone\": \"3026905045\",\n\n    \"monthly_income\": 1125,\n    \"income_payment_type\": \"Direct Deposit\",\n\n    \"next_pay_date\": \"2026-09-15\",\n    \"second_pay_date\": \"2026-09-30\",\n    \"pay_frequency\": \"Semi-Monthly\",\n\n    \"social_security_number\": \"221642257\",\n    \"driver_license_number\": \"9246446\",\n\n    \"bank_name\": \"wilmington trust\",\n    \"bank_account_number\": \"27887511\",\n    \"bank_aba\": \"031100092\",\n    \"bank_start\": \"2025-06-08\",\n    \"bank_type\": \"Checking\",\n\n    \"military_active\": 0,\n\n    \"term_email\": 0,\n    \"term_sms\": 0,\n\n    \"website\": \"digitalrewardguide.com\"\n  }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://soft-firefly-317b.dev-romit-pal.workers.dev/api/lead",
+          "protocol": "https",
+          "host": [
+            "soft-firefly-317b",
+            "dev-romit-pal",
+            "workers",
+            "dev"
+          ],
+          "path": [
+            "api",
+            "lead"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
